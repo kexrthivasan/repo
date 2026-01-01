@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Using Phosphor Icons for a premium clean look -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <!-- EDIT: Your Brand Name -->
+            <a href="#" class="logo">Alex.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#testimonials">Stories</a></li>
+                <li><a href="#contact" class="btn-primary">Get in Touch</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <!-- EDIT: Profession / Tagline -->
+                <span class="eyebrow fade-in">Premium Consulting & Design</span>
+                <!-- EDIT: Main Headline -->
+                <h1 class="fade-in delay-1">Elevating Visions <br> into Reality.</h1>
+                <p class="fade-in delay-2">I help forward-thinking professionals and businesses craft efficient,
+                    beautiful, and lasting digital experiences.</p>
+                <div class="hero-actions fade-in delay-3">
+                    <a href="#contact" class="btn-primary large">Start a Project <i class="ph ph-arrow-right"></i></a>
+                    <a href="#services" class="btn-secondary">View Services</a>
+                </div>
+            </div>
+            <div class="hero-image-container fade-in delay-2">
+                <img src="hero_abstract_art.png" alt="Abstract Design Art" class="floating-image">
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about section">
+        <div class="container about-grid">
+            <div class="about-image reveal">
+                <!-- Abstract Premium Placeholder Image Effect -->
+                <div class="image-wrapper">
+                    <div class="block-reveal"></div>
+                    <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=600"
+                        alt="Professional Portrait">
+                </div>
+            </div>
+            <div class="about-text reveal">
+                <h2 class="section-title">Driven by Precision.</h2>
+                <p class="lead">With over 10 years of experience, I bring a unique blend of strategic thinking and
+                    aesthetic excellence to every project.</p>
+                <p>Whether you're looking to redefine your brand, streamline your operations, or capture the perfect
+                    moment, my approach is tailored to high-performance standards. I believe in minimalism, clarity, and
+                    impact.</p>
+
+                <div class="stats-row">
+                    <div class="stat">
+                        <h3 class="counter" data-target="150">0</h3>
+                        <span>Projects Done</span>
+                    </div>
+                    <div class="stat">
+                        <h3 class="counter" data-target="98">0</h3>
+                        <span>% Satisfaction</span>
+                    </div>
+                    <div class="stat">
+                        <h3 class="counter" data-target="12">0</h3>
+                        <span>Years Active</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services section bg-light">
+        <div class="container">
+            <div class="section-header center reveal">
+                <h2 class="section-title">My Expertise</h2>
+                <p class="section-subtitle">Tailored solutions for your specific needs.</p>
+            </div>
+            <div class="services-grid">
+                <!-- EDIT: Service 1 -->
+                <div class="service-card reveal delay-1">
+                    <div class="service-img-wrapper">
+                        <img src="service_consulting.png" alt="Strategic Consulting">
+                    </div>
+                    <!-- <div class="icon-box"><i class="ph ph-strategy"></i></div> -->
+                    <h3>Strategic Consulting</h3>
+                    <p>In-depth analysis and actionable strategies to help your business grow sustainably.</p>
+                    <a href="#contact" class="text-link">Learn more</a>
+                </div>
+                <!-- EDIT: Service 2 -->
+                <div class="service-card reveal delay-2">
+                    <div class="service-img-wrapper">
+                        <img src="service_branding.png" alt="Brand Identity">
+                    </div>
+                    <!-- <div class="icon-box"><i class="ph ph-pen-nib"></i></div> -->
+                    <h3>Brand Identity</h3>
+                    <p>Crafting memorable visual identities that resonate with your target audience.</p>
+                    <a href="#contact" class="text-link">Learn more</a>
+                </div>
+                <!-- EDIT: Service 3 -->
+                <div class="service-card reveal delay-3">
+                    <div class="service-img-wrapper">
+                        <img src="service_development.png" alt="Digital Development">
+                    </div>
+                    <!-- <div class="icon-box"><i class="ph ph-code"></i></div> -->
+                    <h3>Digital Development</h3>
+                    <p>Building robust, scalable, and high-performance digital products.</p>
+                    <a href="#contact" class="text-link">Learn more</a>
+                </div>
+                <!-- EDIT: Service 4 -->
+                <div class="service-card reveal delay-4">
+                    <div class="service-img-wrapper">
+                        <img src="service_photography.png" alt="Visual Storytelling">
+                    </div>
+                    <!-- <div class="icon-box"><i class="ph ph-camera"></i></div> -->
+                    <h3>Visual Storytelling</h3>
+                    <p>Capturing the essence of your work through high-end photography and videography.</p>
+                    <a href="#contact" class="text-link">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Trusted by Industry Leaders</h2>
+            </div>
+            <div class="testimonials-slider reveal delay-1">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review">"The attention to detail is unmatched. The final result exceeded our wildest
+                        expectations and positioned us as a leader in our field."</p>
+                    <div class="reviewer">
+                        <div class="avatar">SJ</div>
+                        <div>
+                            <h4>Sarah Jenkins</h4>
+                            <span>CEO, TechFlow</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review">"Professional, timely, and incredibly talented. A true partner in our success
+                        story."</p>
+                    <div class="reviewer">
+                        <div class="avatar">MR</div>
+                        <div>
+                            <h4>Michael Ross</h4>
+                            <span>Director, ArchStyle</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review">"Simply the best. The design quality is world-class and the functionality is
+                        flawless."</p>
+                    <div class="reviewer">
+                        <div class="avatar">EL</div>
+                        <div>
+                            <h4>Emma Lee</h4>
+                            <span>Founder, GreenSpace</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section">
+        <div class="container contact-wrapper reveal">
+            <div class="contact-info">
+                <h2>Let's create something extraordinary.</h2>
+                <p>Ready to start? Reach out and I'll get back to you within 24 hours.</p>
+
+                <div class="contact-item">
+                    <i class="ph ph-envelope-simple"></i>
+                    <span>hello@alexportfolio.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="ph ph-phone"></i>
+                    <span>+1 (555) 123-4567</span>
+                </div>
+                <div class="contact-item">
+                    <i class="ph ph-map-pin"></i>
+                    <span>Downtown District, New York, NY</span>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary full-width">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#hero" class="logo-footer">Alex.</a>
+                <p>&copy; 2024 Alex Professional. All rights reserved.</p>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+                <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
